@@ -1,0 +1,1 @@
+This wiki contains an exploration of Spark of my areas of interest
