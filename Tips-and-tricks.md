@@ -4,3 +4,10 @@ You can then use carriage return as you would in an IDE
 
 ## When an example is not compiling check the API
 [Spark Scala API](https://spark.apache.org/docs/latest/api/scala/index.html)
+
+## Stop a query
+Stop a query by executing `.stop()` on the query object. When using spark-shell without assigning a `val`/`var` the shell will display the object name (e.g. `res0`) 
+
+```scala
+res0: org.apache.spark.sql.streaming.StreamingQuery = org.apache.spark.sql.execution.streaming.StreamingQueryWrapper@46441754
+```
