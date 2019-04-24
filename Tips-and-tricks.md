@@ -11,3 +11,6 @@ Stop a query by executing `.stop()` on the query object. When using spark-shell 
 ```scala
 res0: org.apache.spark.sql.streaming.StreamingQuery = org.apache.spark.sql.execution.streaming.StreamingQueryWrapper@46441754
 ```
+
+## Spark SQL builtin functions
+https://spark.apache.org/docs/2.4.2/api/sql/
