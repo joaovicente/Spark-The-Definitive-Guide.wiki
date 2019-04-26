@@ -16,7 +16,13 @@ res0: org.apache.spark.sql.streaming.StreamingQuery = org.apache.spark.sql.execu
 https://spark.apache.org/docs/2.4.2/api/sql/
 
 ## Monitoring
-### Videos
-* [Monitoring Structured Streaming using Web UI](https://databricks.com/session/monitoring-structured-streaming-applications-using-web-ui)
-* [Spark performance troubleshooting at scale - Challenges tools and methodologies](https://databricks.com/session/apache-spark-performance-troubleshooting-at-scale-challenges-tools-and-methodologies)
-* [Streaming Programming techniques you should know](https://databricks.com/session/apache-spark-streaming-programming-techniques-you-should-know)
+TODO: Add relevant conference videos
+
+## Scala tutorials
+* [Scala exercises - Tutorial](https://www.scala-exercises.org/scala_tutorial)
+* [Scala exercises - Std Lib](https://www.scala-exercises.org/std_lib)
+* [Allaboutscala](http://allaboutscala.com/) - includes setting up IDEA, unit testing, etc
+* [Tutorials point quick guide](https://www.tutorialspoint.com/scala/scala_quick_guide.htm) - where I started
+
+> Also see [Cheat sheet](http://www.cheat-sheets.org/saved-copy/Scala_Cheatsheet.pdf)
+> And books: [Programming in Scala - Odersky 2016](https://learning.oreilly.com/library/view/programming-in-scala/9780981531687/) and [Scala cookbook by Alexander](https://learning.oreilly.com/library/view/scala-cookbook/9781449340292)
