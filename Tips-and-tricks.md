@@ -24,5 +24,5 @@ TODO: Add relevant conference videos
 * [Allaboutscala](http://allaboutscala.com/) - includes setting up IDEA, unit testing, etc
 * [Tutorials point quick guide](https://www.tutorialspoint.com/scala/scala_quick_guide.htm) - where I started
 
-> Also see [Cheat sheet](http://www.cheat-sheets.org/saved-copy/Scala_Cheatsheet.pdf)
+> Also see [Cheat sheet](https://alvinalexander.com/downloads/scala/Scala-Cheat-Sheet-devdaily.pdf)
 > and books: [Programming in Scala - Odersky 2016](https://learning.oreilly.com/library/view/programming-in-scala/9780981531687/) and [Scala cookbook by Alexander](https://learning.oreilly.com/library/view/scala-cookbook/9781449340292)
